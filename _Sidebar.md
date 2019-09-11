@@ -1,5 +1,5 @@
 # Configuration
-* ## [SETUP Menu](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/SETUP-Menu)
+* ## SETUP Menu
   * ### Unlock EEPROM
   * ### Clear EEPROM
   * ### [Bowden Length Calibration](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/Bowden-Length-Calibration)
