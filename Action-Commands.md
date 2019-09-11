@@ -1,5 +1,3 @@
-# Action Commands
-
 1. Create/Find your **Bot TOKEN** and **Chat ID**, [this](https://www.shellhacks.com/telegram-api-send-message-personal-notification-bot/) is a good guide that covers how to make your system **linux** commands
 
 2. Setup Octoprint/Octopi if you haven't....
