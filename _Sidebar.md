@@ -4,8 +4,8 @@
   * [Action Commands](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/Action-Commands)
 * #### Troubleshooting
   * Error States
-  * [MMU2S Load Failed to Pass FINDA](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Load-Failed-to-Pass-FINDA)
-  * [MMU2S Load Failed to Pass IR_SENSOR](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Load-Failed-to-Pass-IR_SENSOR)
-  * [MMU2S Unload Failed](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Unload-Failed)
-  * [MMU2S Heatbreak Jam/Clog Detected](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Heatbreak-Jam-Clog-Detected)
+    * [MMU2S Load Failed to Pass FINDA](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Load-Failed-to-Pass-FINDA)
+    * [MMU2S Load Failed to Pass IR_SENSOR](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Load-Failed-to-Pass-IR_SENSOR)
+    * [MMU2S Unload Failed](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Unload-Failed)
+    * [MMU2S Heatbreak Jam/Clog Detected](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Heatbreak-Jam-Clog-Detected)
 * #### [Recommended Hardware Mods](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/Recommended-Hardware-Mods)
