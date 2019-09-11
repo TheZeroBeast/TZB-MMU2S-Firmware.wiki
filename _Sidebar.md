@@ -8,4 +8,4 @@
   * [MMU2S Load Failed to Pass IR_SENSOR](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Load-Failed-to-Pass-IR_SENSOR)
   * [MMU2S Unload Failed](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Unload-Failed)
   * [MMU2S Heatbreak Jam/Clog Detected](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Heatbreak-Jam-Clog-Detected)
-* #### [Recommended Hardware Mods]()
+* #### [Recommended Hardware Mods](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/Recommended-Hardware-Mods)
