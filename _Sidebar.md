@@ -4,6 +4,7 @@
   * [Bowden Length Calibration](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/Bowden-Length-Calibration)
   * [Action Commands](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/Action-Commands)
   * [Modes]()
+  * [Filament Types](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/Filament-Types)
 * #### Error States
   * [MMU2S Load Failed to Pass FINDA](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Load-Failed-to-Pass-FINDA)
   * [MMU2S Load Failed to Pass IR_SENSOR](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/MMU2S-Load-Failed-to-Pass-IR_SENSOR)
