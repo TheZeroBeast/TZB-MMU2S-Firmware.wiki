@@ -1,9 +1,9 @@
 * #### Feature Walkthroughs
 * #### Configuration
-  * [SETUP Menu]()
+  * SETUP Menu
   * [Bowden Length Calibration](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/Bowden-Length-Calibration)
   * [Action Commands](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/Action-Commands)
-  * [Modes]()
+  * Modes
   * [Filament Types](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/Filament-Types)
   * [FINDA](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/FINDA)
 * #### Error States
