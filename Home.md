@@ -11,4 +11,4 @@ MK3-FSensor not triggering, rare if setup correct, dust/particles still build up
   
 ### Compatibility
 **Only the MK3S is compatible** with this firmware  
-**MK2.5S** is under review with the help of **habitforming11**
+**MK2.5S** is under review with the help of [**habitforming11**](https://github.com/habitforming11)
