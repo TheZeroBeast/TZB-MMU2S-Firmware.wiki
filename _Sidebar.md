@@ -1,3 +1,4 @@
+* ### [Home](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki)
 * #### Feature Walkthroughs
 * #### Configuration
   * SETUP Menu
