@@ -10,4 +10,5 @@ MK3-FSensor not triggering, rare if setup correct, dust/particles still build up
 **DEFAULT FACTORY BOWDEN LENGETH OF 350mm**   
   
 ### Compatibility
-   **Only the MK3S is compatible** with this firmware (If anyone has a MK2.5S:MMU2S setup and wants to test it's just the Printer side that'll need tweaking)
+**Only the MK3S is compatible** with this firmware  
+**MK2.5S** is under review with the help of **habitforming11**
