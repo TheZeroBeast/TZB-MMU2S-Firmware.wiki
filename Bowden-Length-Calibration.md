@@ -5,7 +5,7 @@ Please follow these steps to adjust **BOWDEN_LENGTH** in the **MMU2S SETUP** men
    3. As per **STOCK** FW, use **LEFT** button to move LED to **fourth** position
    4. Use **MIDDLE** button to enter calibration
    5. Use **MIDDLE** button again to load for **Bowden Length** Calibration
-   6. Use **LEFT/RIGHT** buttons to adjust until about **FLUSH** with end of tube when detatched from extruder
+   6. Use **LEFT/RIGHT** buttons to adjust until **CENTERED** with bondtech gears
    7. Use **MIDDLE** button to **unload**  
      a. Use **MIDDLE** button to re-load to recheck until happy  
      b. Use **LEFT** button to save and exit  
