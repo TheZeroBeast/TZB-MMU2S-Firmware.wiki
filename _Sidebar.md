@@ -1,4 +1,5 @@
 * ### [Home](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki)
+* #### [Flashing Procedure](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/wiki/Flashing-Procedure)
 * #### Feature Walkthroughs
 * #### Configuration
   * SETUP Menu
