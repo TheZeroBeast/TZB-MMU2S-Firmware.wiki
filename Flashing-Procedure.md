@@ -2,7 +2,6 @@ This is an outline to be fine tuned with the addition of a walkthrough video.
 
 ## FLASHING TO TZB FW
 #### FLASHING PRINTER
-___________________________________________________________________________
 1. Ensure printer is powered off (at **PSU** toggle switch is fine)
 2. Connect **USB** cable from **Computer** to **Printer**
 3. Open **PRUSA Slicer**
@@ -15,8 +14,8 @@ ___________________________________________________________________________
   - **Computer** should report success
 8. Disconnect **USB** from **Printer**
 9. Power **OFF Printer** (**PSU** toggle switch is fine again)
+***
 #### FLASHING MMU2S
-___________________________________________________________________________
 9. Connect **USB** cable from **Computer** to **MMU2S**
 10. Open **PRUSA Slicer** (if not still open)
 11. Open **Flash Firmware** from **help** menu
@@ -29,10 +28,10 @@ ___________________________________________________________________________
 15. Disconnect **USB** from **MMU2S**
 16. Power **OFF Printer** (**PSU** toggle switch is fine again)
 17. Wait **10s**
-18. Power **ON** printer
+18. Power **ON** printer  
 
 ## FLASHING TO STOCK FW
-___________________________________________________________________________
+#### FLASHING PRINTER
 1. Ensure printer is powered off (at **PSU** toggle switch is fine)
 2. Connect **USB** cable from **Computer** to **Printer**
 3. Open **PRUSA Slicer**
@@ -45,8 +44,8 @@ ___________________________________________________________________________
   - **Computer** should report success
 8. Disconnect **USB** from **Printer**
 9. Power **OFF Printer** (**PSU** toggle switch is fine again)
+***
 #### FLASHING MMU2S
-___________________________________________________________________________
 9. Connect **USB** cable from **Computer** to **MMU2S**
 10. Open **PRUSA Slicer** (if not still open)
 11. Open **Flash Firmware** from **help** menu
