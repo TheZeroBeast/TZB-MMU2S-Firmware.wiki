@@ -1,5 +1,7 @@
 This is an outline to be fine tuned with the addition of a walkthrough video.
 
+[Walkthrough Stock PRUSA FW to TZB FW](https://youtu.be/KaU4PTy0tPE)  
+
 [Walkthrough TZB FW to Stock PRUSA FW](https://youtu.be/wySc5wFZUG8)
 
 ## FLASHING TO TZB FW
