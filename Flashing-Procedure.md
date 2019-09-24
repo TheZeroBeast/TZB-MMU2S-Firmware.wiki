@@ -1,5 +1,6 @@
 This is an outline to be fine tuned with the addition of a walkthrough video.
-[](https://youtu.be/wySc5wFZUG8)
+
+[Walkthrough TZB FW to Stock PRUSA FW](https://youtu.be/wySc5wFZUG8)
 
 ## FLASHING TO TZB FW
 #### FLASHING PRINTER
