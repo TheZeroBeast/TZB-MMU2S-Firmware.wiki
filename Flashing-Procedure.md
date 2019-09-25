@@ -1,8 +1,8 @@
 This is an outline to be fine tuned with the addition of a walkthrough video.
 
-[Walkthrough Stock PRUSA FW to TZB FW](https://youtu.be/KaU4PTy0tPE)  
+[![](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/blob/MMU2S-TZB/include/wiki_images/TZB%203%200%200%20RC3%20FLASHING%20STOCK%20to%20TZB.png)](https://youtu.be/KaU4PTy0tPE)  
 
-[Walkthrough TZB FW to Stock PRUSA FW](https://youtu.be/rhtBBcRz29A)
+[![](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/blob/MMU2S-TZB/include/wiki_images/TZB%203%200%200%20RC3%20FLASHING%20TZB%20to%20STOCK.png)](https://youtu.be/rhtBBcRz29A)
 
 ## FLASHING TO TZB FW
 #### FLASHING PRINTER
