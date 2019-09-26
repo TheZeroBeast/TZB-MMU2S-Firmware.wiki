@@ -1,4 +1,4 @@
-[![](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/blob/MMU2S-TZB/include/wiki_images/TZB%203%200%200%20RC3%20Bowden%20Calibration.png)](https://youtu.be/vNqOJdWTBZM)
+[![](https://user-images.githubusercontent.com/20939095/65720183-c98de700-e0ea-11e9-99db-214fff9fe2e5.png)](https://youtu.be/vNqOJdWTBZM)
 
 Please follow these steps to adjust **BOWDEN_LENGTH** in the **MMU2S SETUP** menu  
 **(Note: ONLY FIRST FILAMENT CHANNEL IS CALIBRATED for a (+)(-) ballpark sensing duration)**
