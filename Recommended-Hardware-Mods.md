@@ -4,7 +4,7 @@ I also highly recommend if you're **NOT** keen on the **EXTRUDER** **TOWER** to 
 TZB MK3S:MMU2S Extruder](https://www.prusaprinters.org/prints/5756-tzb-mk3s-mmu2s-extruder-no-tower)
 
 ## MMU2S Filament Buffer
-If you're also having issues with all that retracted filament I've re-imagined the TNDave Filament Buffer with my own modern CAD wizardry.
+If you're also having issues with all that retracted filament I've re-imagined the TNDave Filament Buffer with my own modern CAD wizardry.  
 [<img src="https://user-images.githubusercontent.com/20939095/65719711-b3cbf200-e0e9-11e9-90c2-966923317750.PNG" height="300">\
 TZB MMU2S Filament Buffer](https://www.thingiverse.com/thing:3847626)
 
