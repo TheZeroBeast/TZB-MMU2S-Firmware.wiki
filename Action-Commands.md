@@ -12,7 +12,7 @@
   // action:**mmuFailedUnload**  
   // action:**jamDetected**  
 
-![MMU2S-Octoprint-Action-Command-Setup](https://github.com/TheZeroBeast/TZB-MMU2S-Firmware/blob/MMU2S-TZB/MMU2S-Octoprint-Action-Command-Setup-3.0.0-RC2.png)
+<img width="600" alt="MMU2S-Octoprint-Action-Command-Setup-3 0 0-RC2" src="https://user-images.githubusercontent.com/20939095/65760864-1c09ea80-e161-11e9-979f-a723e4bcd417.png">
 
 
 **Note:** I have stumbled on a couple of **characters** that OctoPi/Octoprint doesn't like. Exclamation(!) marks & apostrophes (').  
