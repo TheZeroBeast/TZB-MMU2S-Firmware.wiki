@@ -10,4 +10,4 @@ TZB MMU2S Filament Buffer](https://www.thingiverse.com/thing:3847626)
 
 ## MMU2S Selector M10 with Magnet Assist
 [<img src="https://user-images.githubusercontent.com/20939095/65719374-09ec6580-e0e9-11e9-9624-aa239ac53aa7.PNG" height="300">\
-TZB MMU2S Selector M10 No Blade](https://www.thingiverse.com/thing:3882042)
+TZB MMU2S Selector M10](https://www.thingiverse.com/thing:3882042)
