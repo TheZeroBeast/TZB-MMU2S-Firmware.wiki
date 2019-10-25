@@ -8,7 +8,3 @@ You **DO NOT** have to reset to factory settings, all the same EEPROM data struc
 Bowden Length is still important as load is optimised to minimise the posibility of grinding in the event of the  
 MK3-FSensor not triggering, rare if setup correct, dust/particles still build up over time.  
 **DEFAULT FACTORY BOWDEN LENGETH OF 350mm**   
-  
-### Compatibility
-**Only the MK3S is compatible** with this firmware  
-**MK2.5S** is under review with the help of [**habitforming11**](https://github.com/habitforming11)
